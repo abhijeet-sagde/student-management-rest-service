@@ -36,6 +36,9 @@ public class StudentController {
 
         StudentRequest s = service.saveStudent(student);
 
+        LOGGER.info("Response Message Message : {}, status: {}"
+                , mapper.writeValueAsString(student),HttpStatus.OK);
+
         return new ResponseEntity<>(s, HttpStatus.OK);
     }
 
